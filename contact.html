@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+</head>
+    <style>
+        p{
+            color: white;
+            font-size: 30px;
+            padding-top: 8%;
+            padding-left: 12%;
+        }
+        form {
+            background-color: #490606ea;
+            border-radius: 10px;
+            padding-left: 38%;
+            width: 60%;
+            margin-top: 220px;
+            margin-bottom: 100px;
+            margin-left: 1%;
+            padding-bottom: 5%;
+            font-size: 15px;
+        }
+        .send {
+            font-size: 15px;
+            margin-left: 15%;
+        }
+        
+        .message {
+            margin-left: 5%;
+        }
+        .background-container{
+            background-image: url(photo.JPG); 
+            background-position: center;
+            background-size: cover;
+            margin-top: 5px;
+        }
+
+        .navbar {
+            color: darkred;
+            background-color: #f4e9e9;
+            font-size: 35px;
+            margin: 15px;
+            word-spacing: 10mm;
+            padding-top: 50px;
+            text-align: center;
+            float: right;
+            width: 97%;
+            height: 100px;
+         }
+        .icon {
+            margin-left:60px;
+            margin-bottom: 150px;
+            float: left;
+            padding-left: 10px;
+            border: 3px solid brown;
+         }
+
+         .contactme {
+            font-size: 30px;
+            margin-left: 45%;
+            padding-bottom: 100px;
+         }
+    </style>
+<body>
+    
+    <div class="background-container">
+        <!-- Header Section -->
+        <header>
+            <nav class="navbar">
+                <div class="icon">
+                    <a href="web.html">
+                        <img src="logo.jpeg" alt="sbk logo" height="150" width="150">
+                    </a>
+                </div>
+                <a href="web.html"> HOME</a> 
+                <a href="about.html"> ABOUT</a>
+                <a href="hobbies.html"> HOBBIES</a> 
+                <a href="contact.html"> CONTACT</a>
+             </nav>
+             <br><br>
+
+             <div class="form">
+             
+                <form action="myjavascript.js" method="post">
+                    <p><b>Send a Message</b>
+                    </p>
+                     <input type="text" value="your name"><br>
+                     <input type="text" value="your e-mail"><br>
+                     <input type="text" value="subject"><br><br>
+                     <textarea name="message" id="message" cols="30" rows="10" value="message" class="message"></textarea><br><br>
+                     <input type="submit" value="send" class="send">
+                </form>
+            </div>
+
+             <div class="contactme">
+                <a href="https://www.instagram.com/sevvallkocer/" target="_blank">
+                <img src="Instagram_icon.png" alt="Instagram_icon" width="30" height="30">
+            </a>
+            <a href="https://tr.linkedin.com/in/şevval-bengisu-koçer-271549248" target="_blank">
+                <img src="LinkedIn_logo.png" alt="LinkedIn_logo" width="30" height="30">
+            </a>
+            <a href="https://vsco.co/sevvalkocer/gallery" target="_blank">
+                <img src="vsco_logo.png" alt="vsco_icon" width="30" height="30">
+            </a>
+            <a href="contact.html" target="_blank">
+                <img src="mail.png" alt="mail_logo" width="30" height="30">
+            </a>
+        </div>
+    </header>
+    </div>
+    
+</body>
+</html>
